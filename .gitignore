@@ -1,0 +1,17 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+
+# Runtime data files
+*.dat
+
+# Office temp files
+~$*
+*.tmp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
